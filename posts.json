@@ -1,5 +1,5 @@
 {
- "total": 40,
+ "total": 41,
  "projetos": [
   {
    "t": "Confere: cada movimento com o seu documento",
@@ -25,6 +25,13 @@
   }
  ],
  "posts": [
+  {
+   "t": "Pipelines de agentes que falham em silêncio",
+   "d": "Descubrimos como uma rotina de ingestão saía com código 0 sem digerir nada. O gargalo, a correção e a lição sobre códigos de saída.",
+   "m": "2026-12-01",
+   "u": "https://luisacmarques2013-pixel.github.io/gravurak/posts/pipelines-de-agentes-que-falham-em-silencio.html",
+   "pilar": "agentes"
+  },
   {
    "t": "Mover gigabytes sem quebrar venvs e atalhos",
    "d": "Como migramos 119 GB entre discos num Windows doméstico, mantivemos venvs, git e atalhos a funcionar e evitámos apagar renders noutro projeto.",

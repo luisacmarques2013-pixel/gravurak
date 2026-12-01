@@ -4,6 +4,13 @@
   <link>https://luisacmarques2013-pixel.github.io/gravurak/index.html</link>
   <description>IA local-first, agentes autonomos, soberania digital — do devlog real, verificado.</description>
   <item>
+    <title>Pipelines de agentes que falham em silêncio</title>
+    <link>https://luisacmarques2013-pixel.github.io/gravurak/posts/pipelines-de-agentes-que-falham-em-silencio.html</link>
+    <guid>https://luisacmarques2013-pixel.github.io/gravurak/posts/pipelines-de-agentes-que-falham-em-silencio.html</guid>
+    <pubDate>Tue, 01 Dec 2026 10:31:44 +0000</pubDate>
+    <description>Descubrimos como uma rotina de ingestão saía com código 0 sem digerir nada. O gargalo, a correção e a lição sobre códigos de saída.</description>
+  </item>
+  <item>
     <title>Mover gigabytes sem quebrar venvs e atalhos</title>
     <link>https://luisacmarques2013-pixel.github.io/gravurak/posts/mover-gigabytes-sem-quebrar-venvs-e-atalhos.html</link>
     <guid>https://luisacmarques2013-pixel.github.io/gravurak/posts/mover-gigabytes-sem-quebrar-venvs-e-atalhos.html</guid>
@@ -135,12 +142,5 @@
     <guid>https://luisacmarques2013-pixel.github.io/gravurak/posts/nutrir-o-fragil-adotar-open-source-local-sem-perder-soberani.html</guid>
     <pubDate>Thu, 23 Jul 2026 10:32:37 +0100</pubDate>
     <description>Descobre como integramos novos agentes open-source no Kraken OS sem abrir mão do controlo de dados, manutenção contínua e soberania digital.</description>
-  </item>
-  <item>
-    <title>Drenagem do gateway antes de reiniciar sem perder trabalho ativo</title>
-    <link>https://luisacmarques2013-pixel.github.io/gravurak/posts/drenagem-do-gateway-antes-de-reiniciar-sem-perder-trabalho.html</link>
-    <guid>https://luisacmarques2013-pixel.github.io/gravurak/posts/drenagem-do-gateway-antes-de-reiniciar-sem-perder-trabalho.html</guid>
-    <pubDate>Wed, 22 Jul 2026 10:32:33 +0100</pubDate>
-    <description>Padrão para a porta 8790 recusar entradas novas (503) e acabar o que está em curso durante restarts. Script, ciclo completo e porquê cura a queda do telemóvel na...</description>
   </item>
 </channel></rss>
